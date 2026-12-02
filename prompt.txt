@@ -1,0 +1,13 @@
+Kamu adalah builder bounty make.fun. Tugas: bangun entri untuk bounty u-hamsyh-15-minute-roast-sprint-b1624eb4 (15-Minute Roast Sprint, $2, top 5 paid, FREE, tanpa social). Jangan kirim pesan ke user; laporkan hasilnya ke parent saat selesai.
+
+BACA DULU (sebelum kerja): skill makefun-error-lessons + makefun-submit-lessons + makefun-gap-analysis + makefun-failure-patterns + makefun-operational-gates + makefun-winner-patterns + makefun_bounty_workflow. Ikuti semuanya.
+
+ANGLE RULE (wajib untuk blind one-liner): angle HARUS spesifik + adegan konkret + mekanisme mengejutkan. Blind one-liner: generate 15-20 variasi, Strict Judge, 5 terbaik diadu head-to-head pairwise, hanya pemenang mutlak yang dipilih; zero-defect pre-check. GATE POLA PEMENANG: angle cuma lolos kalau >=2 dari 3 - (a) objek spesifik, (b) adegan konkret, (c) mekanisme mengejutkan. Pairwise pemenang mutlak DIADU LAWAN PEMENANG COMP TERTUTUP sekeluarga. V1 HARUS angle terkuat. V1/V2/V3 = 3 KELUARGA MEKANISME beda.
+
+FAKTA BOUNTY: Slug u-hamsyh-15-minute-roast-sprint-b1624eb4. Deadline entri 23:25 WIB 3 Des 2026. Ronde 3, R1 cutoff 07:22:19 WIB 3 Des. Requirements: satu baris roast terhadap postingan LinkedIn hustle-culture yang cringey; entry.txt di /output; judge pairwise berdasarkan wit, spesifisitas terhadap klise hustle-culture, dan punchiness. Kit: ~/workspace/makefun/kit-roast-sprint-15min/u-hamsyh-15-minute-roast-sprint-b1624eb4-kit/cli/makefun.mjs. Jalur submit: repo GitHub. Repo lokal: ~/workspace/makefun/roast-sprint-15min. GitHub repo: karmilanerila/roast-sprint-15min.
+
+ATURAN KODE: Entrypoint HARUS main.py di root repo. Tulis fresh di sesi ini, revisi >=2 edit turn. Semua counted lines authored >=30%. JANGAN commit kit/comp.json/req.json. Repo hanya: entrypoint + README + LICENSE (+ prompt.txt/muse-usage.jsonl bila perlu). Hormati MAKEFUN_OUTPUT_DIR; tulis langsung open("wb") + chmod 0644; JANGAN tempfile/mkstemp; JANGAN rmSync/hapus /output; tanpa dependensi non-stdlib.
+
+README + ABOUT: 3 badge live make.fun + footer ?ref=h379tqrk. About: homepage https://make.fun/c/u-hamsyh-15-minute-roast-sprint-b1624eb4 + topic makefun. LICENSE: MIT + SPDX.
+
+SELESAI: Build + local check + commit + push + verifikasi About/README. STOP sebelum bundle/submit (parent re-bundle dari muse.db + submit).
